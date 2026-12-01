@@ -1,0 +1,6 @@
+# Personal puzzle inputs (AoC asks not to publish them)
+data.txt
+input.txt
+
+# Cache derived from puzzle input
+storedSorted.txt
