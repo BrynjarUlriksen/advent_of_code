@@ -4,3 +4,6 @@ input.txt
 
 # Cache derived from puzzle input
 storedSorted.txt
+
+# 2024 puzzle inputs (testInput/ is kept)
+2024/input/
