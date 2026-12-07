@@ -35,3 +35,10 @@ func SortMapOnValue(m map[int]int, ascending bool) []KeyValue {
 	})
 	return keys
 }
+
+type Node struct {
+	Key      int
+	Value    int
+	Children []*Node
+	parent   *Node
+}
