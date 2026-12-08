@@ -214,6 +214,7 @@ type Node struct {
 	Value    string
 	Children []*Node
 	Parents  []*Node
+	Depth    int
 }
 
 func CreateMapFromLines(lines []string) (map[Point2D]string, int, int) {
